@@ -1,0 +1,5 @@
+transformers==4.39.3
+torch
+gradio==5.31.0
+sentencepiece
+accelerate
